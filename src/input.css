@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+    --font-inter: Inter, sans-serif;
+    --color-fundo: #E3E9F2;
+    --color-texto: #0B1F3A;
+    --color-painel-icone: #3B5FC4;
+}
+
+
+/* Telas grandes: aumenta o tamanho base para tudo crescer junto
+   (textos, espaçamentos e cards usam rem) */
+@layer base {
+    @media (min-width: 1920px) {
+        html {
+            font-size: 112.5%;
+        }
+    }
+
+    @media (min-width: 2400px) {
+        html {
+            font-size: 125%;
+        }
+    }
+}
